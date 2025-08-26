@@ -63,7 +63,7 @@ export const TextFields = ({
     });
 
   return (
-    <div className="grid place-items-center w-[375px] mt-19 text-white">
+    <div className="grid place-items-center w-[375px] xl:w-[1280px] xl:mx-auto mt-19 text-white">
       {/* Search Bar */}
       <div>
         <Textarea
